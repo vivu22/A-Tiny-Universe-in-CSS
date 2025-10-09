@@ -53,9 +53,9 @@ The animation relies on two main concepts:
 
 -----
 
-## 👤 Author
 
-  * **vivu22** - [https://github.com/vivu22](https://www.google.com/search?q=https://github.com/vivu22)
+👩‍💻 Author
 
------
+Created by Vivek Kumar Bauri
 
+⭐ If you found this project helpful, give it a star on GitHub! ⭐
